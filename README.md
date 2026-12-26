@@ -16,14 +16,16 @@
 
 ## Table of Contents
 - [Table of Contents](#table-of-contents)
-- [Installation](#installation)
+- [Setup](#setup)
 - [Features](#features)
 - [Build](#build)
 - [Author](#author)
 - [License](#license)
 
-## Installation
-共有ライブラリをビルドして各ビルドツールでいい感じに使う
+## Setup
+```
+$ git clone --recursive https://github.com/LiuToki/liut-clang-tidy-rules.git
+```
 
 ## Features
 - Math Checks
